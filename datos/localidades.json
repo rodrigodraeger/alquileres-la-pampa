@@ -1,0 +1,90 @@
+{
+ "Santa Rosa": {
+  "lat": -36.62043,
+  "lon": -64.29058,
+  "referencia": "Plaza San Martín",
+  "bbox": {
+   "s": -36.6736,
+   "w": -64.3573,
+   "n": -36.5719,
+   "e": -64.2477
+  }
+ },
+ "Toay": {
+  "lat": -36.67291,
+  "lon": -64.37967,
+  "referencia": "centro de Toay",
+  "bbox": {
+   "s": -36.7148,
+   "w": -64.4481,
+   "n": -36.6246,
+   "e": -64.3315
+  }
+ },
+ "General Pico": {
+  "lat": -35.65911,
+  "lon": -63.75761,
+  "referencia": "Plaza San Martín",
+  "bbox": {
+   "s": -35.6969,
+   "w": -63.7952,
+   "n": -35.6339,
+   "e": -63.7242
+  }
+ },
+ "Speluzzi": {
+  "lat": -35.5497003,
+  "lon": -63.8204812,
+  "referencia": "centro de Speluzzi",
+  "bbox": {
+   "s": -35.5559165,
+   "w": -63.8276433,
+   "n": -35.5435636,
+   "e": -63.8108108
+  }
+ },
+ "25 de Mayo": {
+  "lat": -37.7707789,
+  "lon": -67.7176368,
+  "referencia": "centro de 25 de Mayo",
+  "bbox": {
+   "s": -37.8308,
+   "w": -67.7776,
+   "n": -37.7108,
+   "e": -67.6576
+  }
+ },
+ "Eduardo Castex": {
+  "lat": -35.9160231,
+  "lon": -64.2956566,
+  "referencia": "centro de Eduardo Castex",
+  "bbox": {
+   "s": -35.9247565,
+   "w": -64.3108661,
+   "n": -35.9037313,
+   "e": -64.2691388
+  }
+ },
+ "General Acha": {
+  "lat": -37.3781867,
+  "lon": -64.6043041,
+  "referencia": "centro de General Acha",
+  "bbox": {
+   "s": -37.3891726,
+   "w": -64.6162068,
+   "n": -37.3591391,
+   "e": -64.5697189
+  }
+ },
+ "Ingeniero Luiggi": {
+  "lat": -35.3885495,
+  "lon": -64.4674738,
+  "referencia": "centro de Ingeniero Luiggi",
+  "bbox": {
+   "s": -35.4485,
+   "w": -64.5275,
+   "n": -35.3285,
+   "e": -64.4075
+  }
+ }
+}

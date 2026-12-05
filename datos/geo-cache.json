@@ -1,0 +1,964 @@
+{
+ "{\"l\":\"Santa Rosa\",\"a\":\"Avenida San Martín Oeste 854\"}": {
+  "lat": -36.6208979,
+  "lon": -64.2970182,
+  "tipo": "secondary",
+  "nombre": "Avenida San Martín Oeste, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Bonnet 524\"}": {
+  "lat": -36.5987902,
+  "lon": -64.2855276,
+  "tipo": "residential",
+  "nombre": "Juan Bonnet, Villa Elisa, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Soza 311\"}": null,
+ "{\"l\":\"Santa Rosa\",\"a\":\"Mansilla\"}": {
+  "lat": -36.6177581,
+  "lon": -64.2879223,
+  "tipo": "residential",
+  "nombre": "Mansilla, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Pestalozzi 1555\"}": {
+  "lat": -36.6393374,
+  "lon": -64.2935424,
+  "tipo": "place",
+  "nombre": "1555, José Pestalozzi, 26 de Septiembre, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Juan XXIII 966\"}": {
+  "lat": -36.6312508,
+  "lon": -64.2919579,
+  "tipo": "place",
+  "nombre": "966, Juan XXIII, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"x\":[\"Neuquén\",\"La Rioja\"]}": {
+  "lat": -36.6104574,
+  "lon": -64.2911133,
+  "tipo": "esquina",
+  "nombre": "Neuquén y La Rioja",
+  "precision": "esquina"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Catamarca 330\"}": {
+  "lat": -36.6138777,
+  "lon": -64.2863804,
+  "tipo": "place",
+  "nombre": "330, Catamarca, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"x\":[\"Raúl B. Díaz\",\"Paraná\"]}": {
+  "lat": -36.6019932,
+  "lon": -64.2897577,
+  "tipo": "esquina",
+  "nombre": "Raúl B. Díaz y Paraná",
+  "precision": "esquina"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Urquiza\"}": {
+  "lat": -36.6182796,
+  "lon": -64.2820939,
+  "tipo": "residential",
+  "nombre": "Urquiza, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Lagos 356\"}": {
+  "lat": -36.6188769,
+  "lon": -64.2866191,
+  "tipo": "place",
+  "nombre": "356, Hilario Lagos, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Florencio Pérez 1576\"}": null,
+ "{\"l\":\"Santa Rosa\",\"a\":\"Neuquén 476\"}": {
+  "lat": -36.6103282,
+  "lon": -64.2881318,
+  "tipo": "place",
+  "nombre": "476, Neuquén, Tomás Mason Sur, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Colombia 1093\"}": {
+  "lat": -36.6267507,
+  "lon": -64.3007359,
+  "tipo": "place",
+  "nombre": "1093, Colombia, Villa Santillán Oeste, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"7\",\"104\",\"106\"]}": {
+  "lat": -35.666055150000005,
+  "lon": -63.7689393,
+  "tipo": "cuadra",
+  "nombre": "7 entre 104 y 106",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Lagos 353\"}": {
+  "lat": -36.6187622,
+  "lon": -64.2866421,
+  "tipo": "place",
+  "nombre": "353, Hilario Lagos, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Viniegra 532\"}": {
+  "lat": -36.61188,
+  "lon": -64.2796196,
+  "tipo": "place",
+  "nombre": "532, Máximo Viniegra, Villa Alonso Norte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"5\",\"118\",\"120\"]}": null,
+ "{\"l\":\"General Pico\",\"x\":[\"1\",\"114\",\"116\"]}": {
+  "lat": -35.66756845,
+  "lon": -63.7764634,
+  "tipo": "cuadra",
+  "nombre": "1 entre 114 y 116",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"7\",\"118\",\"120\"]}": {
+  "lat": -35.671598200000005,
+  "lon": -63.77523965,
+  "tipo": "cuadra",
+  "nombre": "7 entre 118 y 120",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"11\",\"32\",\"34\"]}": {
+  "lat": -35.65301445,
+  "lon": -63.74907555,
+  "tipo": "cuadra",
+  "nombre": "11 entre 32 y 34",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Coronel Gil 700\"}": {
+  "lat": -36.6188006,
+  "lon": -64.2898785,
+  "tipo": "tertiary",
+  "nombre": "Coronel Gil, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"p\":\"Plan Vial\"}": {
+  "lat": -36.6388045,
+  "lon": -64.2675645,
+  "tipo": "suburb",
+  "nombre": "Plan Vial, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, Argentina",
+  "precision": "barrio"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"La Rioja 200\"}": {
+  "lat": -36.6120171,
+  "lon": -64.2911211,
+  "tipo": "residential",
+  "nombre": "La Rioja, Tomás Mason Sur, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Don Bosco 55\"}": {
+  "lat": -36.6242065,
+  "lon": -64.2919405,
+  "tipo": "place",
+  "nombre": "55, Don Bosco, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"General Pico\",\"a\":\"Calle 13 Oeste 1131\"}": {
+  "lat": -35.6751122,
+  "lon": -63.7743949,
+  "tipo": "place",
+  "nombre": "1131, Calle 13 Oeste, San Etelvino, General Pico, Municipio de General Pico, Departamento Maracó, La Pampa, 6360, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"15\",\"108\",\"110\"]}": {
+  "lat": -35.670634899999996,
+  "lon": -63.767099099999996,
+  "tipo": "cuadra",
+  "nombre": "15 entre 108 y 110",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Rivadavia 266\"}": {
+  "lat": -36.6194609,
+  "lon": -64.2873968,
+  "tipo": "place",
+  "nombre": "266, Rivadavia, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"x\":[\"Cervantes\",\"San Martín Oeste\"]}": {
+  "lat": -36.6208984,
+  "lon": -64.2976685,
+  "tipo": "esquina",
+  "nombre": "Cervantes y San Martín Oeste",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"p\":\"Barrio Talleres\"}": {
+  "lat": -35.6650184,
+  "lon": -63.7582605,
+  "tipo": "tourism",
+  "nombre": "Portal Barrio Talleres, Calle 17, Talleres, General Pico, Municipio de General Pico, Departamento Maracó, La Pampa, L6360, Argentina",
+  "precision": "barrio"
+ },
+ "{\"l\":\"General Pico\",\"p\":\"Barrio Universitario\"}": null,
+ "{\"l\":\"General Pico\",\"a\":\"Calle 104 Norte 386\"}": {
+  "lat": -35.6605383,
+  "lon": -63.7748849,
+  "tipo": "place",
+  "nombre": "386, Calle 104 Norte, CEC, Empleados de Comercio, General Pico, Municipio de General Pico, Departamento Maracó, La Pampa, 6360, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"x\":[\"Uruguay\",\"Autonomista\"]}": {
+  "lat": -36.6252522,
+  "lon": -64.2951319,
+  "tipo": "esquina",
+  "nombre": "Uruguay y Autonomista",
+  "precision": "esquina"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Juan XXIII 554\"}": {
+  "lat": -36.6280624,
+  "lon": -64.2958425,
+  "tipo": "place",
+  "nombre": "554, Juan XXIII, Parque Fitte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Coronel Gil 520\"}": {
+  "lat": -36.6223025,
+  "lon": -64.2901689,
+  "tipo": "building",
+  "nombre": "520, Coronel Gil, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Plumerillo 156\"}": {
+  "lat": -36.6274492,
+  "lon": -64.2795876,
+  "tipo": "place",
+  "nombre": "156, Plumerillo, Bella Vista, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"José Ingenieros 1043\"}": {
+  "lat": -36.6310027,
+  "lon": -64.2900834,
+  "tipo": "place",
+  "nombre": "1043, José Ingenieros, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"p\":\"Villa Santillán\"}": {
+  "lat": -36.6338978,
+  "lon": -64.2914923,
+  "tipo": "suburb",
+  "nombre": "Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, Argentina",
+  "precision": "barrio"
+ },
+ "{\"l\":\"General Pico\",\"a\":\"Calle 9 116\"}": {
+  "lat": -35.6640174,
+  "lon": -63.7645996,
+  "tipo": "place",
+  "nombre": "116, Calle 9, Talleres, General Pico, Municipio de General Pico, Departamento Maracó, La Pampa, 6360, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"General Pico\",\"a\":\"Calle 103 Oeste 613\"}": {
+  "lat": -35.6647371,
+  "lon": -63.7766474,
+  "tipo": "place",
+  "nombre": "613, Calle 103 Oeste, CEC, Empleados de Comercio, General Pico, Municipio de General Pico, Departamento Maracó, La Pampa, 6360, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Hipólito Yrigoyen 636\"}": {
+  "lat": -36.6209362,
+  "lon": -64.2818763,
+  "tipo": "tourism",
+  "nombre": "Hipólito Yrigoyen, Avenida San Martín, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"x\":[\"Yrigoyen\",\"Oliver\"]}": {
+  "lat": -36.6198521,
+  "lon": -64.2833977,
+  "tipo": "esquina",
+  "nombre": "Yrigoyen y Oliver",
+  "precision": "esquina"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Moreno 300\"}": {
+  "lat": -36.6242332,
+  "lon": -64.2860111,
+  "tipo": "residential",
+  "nombre": "Moreno, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Carlos Gardel 619\"}": {
+  "lat": -36.6053981,
+  "lon": -64.2730752,
+  "tipo": "place",
+  "nombre": "619, Carlos Gardel, Aeropuerto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Alberdi 715\"}": {
+  "lat": -36.6294324,
+  "lon": -64.2906974,
+  "tipo": "place",
+  "nombre": "715, Juan Bautista Alberdi, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Avenida España 137\"}": {
+  "lat": -36.6253257,
+  "lon": -64.2894032,
+  "tipo": "place",
+  "nombre": "137, Avenida España, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Santiago del Estero 675\"}": {
+  "lat": -36.6070829,
+  "lon": -64.2929451,
+  "tipo": "residential",
+  "nombre": "Santiago del Estero, Tomás Mason Norte, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Juan Facundo Quiroga 922\"}": null,
+ "{\"l\":\"General Pico\",\"a\":\"Calle 2 765\"}": {
+  "lat": -35.6678053,
+  "lon": -63.7623747,
+  "tipo": "place",
+  "nombre": "765, Calle 2, Talleres, General Pico, Municipio de General Pico, Departamento Maracó, La Pampa, 6360, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Avenida Spinetto 920\"}": {
+  "lat": -36.6048483,
+  "lon": -64.2810076,
+  "tipo": "primary",
+  "nombre": "Avenida Agustín Spinetto, Aeropuerto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Mendoza 109\"}": {
+  "lat": -36.611341,
+  "lon": -64.2835823,
+  "tipo": "place",
+  "nombre": "109, Mendoza, Tomás Mason Sur, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"x\":[\"Urquiza\",\"Alem\",\"Lisandro de la Torre\"]}": {
+  "lat": -36.6225395,
+  "lon": -64.28212285000001,
+  "tipo": "cuadra",
+  "nombre": "Urquiza entre Alem y Lisandro de la Torre",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Avenida San Martín Oeste 478\"}": {
+  "lat": -36.6208947,
+  "lon": -64.2924834,
+  "tipo": "secondary",
+  "nombre": "Avenida San Martín Oeste, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Perú 666\"}": {
+  "lat": -36.6283276,
+  "lon": -64.2932967,
+  "tipo": "residential",
+  "nombre": "Perú, Parque Fitte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Venezuela 1053\"}": {
+  "lat": -36.6272695,
+  "lon": -64.2994856,
+  "tipo": "place",
+  "nombre": "1053, Venezuela, Villa Santillán Oeste, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Asunción del Paraguay 476\"}": {
+  "lat": -36.6038611,
+  "lon": -64.2881092,
+  "tipo": "place",
+  "nombre": "476, Asunción del Paraguay, Villa Uhalde, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Don Bosco 223\"}": {
+  "lat": -36.6233751,
+  "lon": -64.2913234,
+  "tipo": "place",
+  "nombre": "223, Don Bosco, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Allan Kardec 1036\"}": {
+  "lat": -36.6278042,
+  "lon": -64.2790561,
+  "tipo": "place",
+  "nombre": "1036, Allan Kardec, Bella Vista, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Laferrere 650\"}": {
+  "lat": -36.6048389,
+  "lon": -64.2727133,
+  "tipo": "place",
+  "nombre": "650, Gregorio De Laferrere, Aeropuerto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"x\":[\"Florencio Pérez\",\"Colombato\"]}": null,
+ "{\"l\":\"Santa Rosa\",\"a\":\"Lisandro de la Torre 434\"}": {
+  "lat": -36.6213771,
+  "lon": -64.2874141,
+  "tipo": "place",
+  "nombre": "434, Lisandro de la Torre, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Perú 721\"}": {
+  "lat": -36.6278852,
+  "lon": -64.2926533,
+  "tipo": "place",
+  "nombre": "721, Perú, Parque Fitte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Jujuy 1717\"}": {
+  "lat": -36.6007022,
+  "lon": -64.2949198,
+  "tipo": "place",
+  "nombre": "1717, Jujuy, Tomás Mason Norte, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Avenida Spinetto 206\"}": {
+  "lat": -36.6039128,
+  "lon": -64.2810105,
+  "tipo": "primary",
+  "nombre": "Avenida Agustín Spinetto, Aeropuerto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"8\",\"121\"]}": {
+  "lat": -35.6509756,
+  "lon": -63.7768798,
+  "tipo": "esquina",
+  "nombre": "8 y 121",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"San Martín\",\"5\"]}": {
+  "lat": -35.6572966,
+  "lon": -63.7599868,
+  "tipo": "esquina",
+  "nombre": "San Martín y 5",
+  "precision": "esquina"
+ },
+ "{\"l\":\"Speluzzi\",\"p\":\"Speluzzi\"}": {
+  "lat": -35.5474658,
+  "lon": -63.815725,
+  "tipo": "railway",
+  "nombre": "Speluzzi, Calle 13, Speluzzi, Comisión de Fomento de Speluzzi, Departamento Maracó, La Pampa, Argentina",
+  "precision": "barrio"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"20\",\"15\"]}": {
+  "lat": -35.6594385,
+  "lon": -63.7532815,
+  "tipo": "esquina",
+  "nombre": "20 y 15",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"15\",\"20\"]}": {
+  "lat": -35.6594385,
+  "lon": -63.7532815,
+  "tipo": "esquina",
+  "nombre": "15 y 20",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"1\",\"18\",\"San Martín\"]}": {
+  "lat": -35.6553454,
+  "lon": -63.761311899999995,
+  "tipo": "cuadra",
+  "nombre": "1 entre 18 y San Martín",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"116 bis\",\"5\",\"7\"]}": {
+  "lat": -35.67028515,
+  "lon": -63.775019650000004,
+  "tipo": "cuadra",
+  "nombre": "116 bis entre 5 y 7",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"10\",\"119\",\"121\"]}": {
+  "lat": -35.650752749999995,
+  "lon": -63.775421699999995,
+  "tipo": "cuadra",
+  "nombre": "10 entre 119 y 121",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"San Martín\",\"101\",\"103\"]}": {
+  "lat": -35.6546281,
+  "lon": -63.763258449999995,
+  "tipo": "cuadra",
+  "nombre": "San Martín entre 101 y 103",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"4\",\"5\",\"3\"]}": {
+  "lat": -35.6622733,
+  "lon": -63.7670673,
+  "tipo": "cuadra",
+  "nombre": "4 entre 5 y 3",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"18\",\"11\",\"13\"]}": {
+  "lat": -35.65908745,
+  "lon": -63.75565085,
+  "tipo": "cuadra",
+  "nombre": "18 entre 11 y 13",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"107\",\"34\",\"32\"]}": {
+  "lat": -35.646147150000004,
+  "lon": -63.7574824,
+  "tipo": "cuadra",
+  "nombre": "107 entre 34 y 32",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"13\",\"San Martín\",\"16\"]}": {
+  "lat": -35.66074675,
+  "lon": -63.75672965,
+  "tipo": "cuadra",
+  "nombre": "13 entre San Martín y 16",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"22\",\"19\"]}": {
+  "lat": -35.6602457,
+  "lon": -63.7504844,
+  "tipo": "esquina",
+  "nombre": "22 y 19",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"7\",\"102\"]}": {
+  "lat": -35.6649128,
+  "lon": -63.7675303,
+  "tipo": "esquina",
+  "nombre": "7 y 102",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"22\",\"7\"]}": {
+  "lat": -35.6556453,
+  "lon": -63.7560879,
+  "tipo": "esquina",
+  "nombre": "22 y 7",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"17\",\"12\",\"10\"]}": {
+  "lat": -35.6645717,
+  "lon": -63.757708449999996,
+  "tipo": "cuadra",
+  "nombre": "17 entre 12 y 10",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"30\",\"3\",\"5\"]}": {
+  "lat": -35.6514907,
+  "lon": -63.7537367,
+  "tipo": "cuadra",
+  "nombre": "30 entre 3 y 5",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"115\",\"16\"]}": {
+  "lat": -35.6503729,
+  "lon": -63.7702657,
+  "tipo": "esquina",
+  "nombre": "115 y 16",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"3\",\"104\",\"106\"]}": {
+  "lat": -35.6645296,
+  "lon": -63.7708044,
+  "tipo": "cuadra",
+  "nombre": "3 entre 104 y 106",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"19\",\"22\"]}": {
+  "lat": -35.6602457,
+  "lon": -63.7504844,
+  "tipo": "esquina",
+  "nombre": "19 y 22",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"11 bis\",\"122\"]}": {
+  "lat": -35.673681,
+  "lon": -63.7755214,
+  "tipo": "esquina",
+  "nombre": "11 bis y 122",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"300\",\"305\",\"307\"]}": {
+  "lat": -35.670974900000004,
+  "lon": -63.77837265,
+  "tipo": "cuadra",
+  "nombre": "300 entre 305 y 307",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"11\",\"110\"]}": {
+  "lat": -35.669486,
+  "lon": -63.7694265,
+  "tipo": "esquina",
+  "nombre": "11 y 110",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"8\",\"1\",\"3\"]}": {
+  "lat": -35.65998565,
+  "lon": -63.7661318,
+  "tipo": "cuadra",
+  "nombre": "8 entre 1 y 3",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"101\",\"20\",\"22\"]}": {
+  "lat": -35.652998749999995,
+  "lon": -63.760293950000005,
+  "tipo": "cuadra",
+  "nombre": "101 entre 20 y 22",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"304\",\"327\",\"327 bis\"]}": {
+  "lat": -35.657603550000005,
+  "lon": -63.781000399999996,
+  "tipo": "cuadra",
+  "nombre": "304 entre 327 y 327 bis",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"24\",\"25\",\"27\"]}": {
+  "lat": -35.66256735,
+  "lon": -63.745782899999995,
+  "tipo": "cuadra",
+  "nombre": "24 entre 25 y 27",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"5\",\"4\",\"6\"]}": {
+  "lat": -35.66228265,
+  "lon": -63.76614,
+  "tipo": "cuadra",
+  "nombre": "5 entre 4 y 6",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"9\",\"110\"]}": {
+  "lat": -35.6687143,
+  "lon": -63.7703653,
+  "tipo": "esquina",
+  "nombre": "9 y 110",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"18\",\"15\",\"17\"]}": {
+  "lat": -35.66062755,
+  "lon": -63.7537744,
+  "tipo": "cuadra",
+  "nombre": "18 entre 15 y 17",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"106\",\"5\",\"7\"]}": {
+  "lat": -35.66605055,
+  "lon": -63.7698896,
+  "tipo": "cuadra",
+  "nombre": "106 entre 5 y 7",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"a\":\"Calle 38 Norte 295\"}": {
+  "lat": -35.6450459,
+  "lon": -63.7539368,
+  "tipo": "place",
+  "nombre": "295, Calle 38 Norte, Frank Allan, General Pico, Municipio de General Pico, Departamento Maracó, La Pampa, 6360, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"23\",\"12\",\"14\"]}": {
+  "lat": -35.66650475,
+  "lon": -63.75350785,
+  "tipo": "cuadra",
+  "nombre": "23 entre 12 y 14",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"p\":\"Facultad de Ciencias Veterinarias\"}": null,
+ "{\"l\":\"General Pico\",\"a\":\"Calle 2 Norte 246\"}": {
+  "lat": -35.6572365,
+  "lon": -63.7749831,
+  "tipo": "residential",
+  "nombre": "Calle 2 Norte, Rucci, José Ignacio Rucci, General Pico, Municipio de General Pico, Departamento Maracó, La Pampa, L6360, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"x\":[\"Constituyentes\",\"Congreso\",\"Medici\"]}": {
+  "lat": -36.629796150000004,
+  "lon": -64.2755792,
+  "tipo": "cuadra",
+  "nombre": "Constituyentes entre Congreso y Medici",
+  "precision": "calle"
+ },
+ "{\"l\":\"Santa Rosa\",\"x\":[\"Alberdi\",\"San Luis\",\"Ferrando\"]}": {
+  "lat": -36.63684375,
+  "lon": -64.3000713,
+  "tipo": "cuadra",
+  "nombre": "Alberdi entre San Luis y Ferrando",
+  "precision": "calle"
+ },
+ "{\"l\":\"25 de Mayo\",\"a\":\"Baldovino Ríos\"}": null,
+ "{\"l\":\"25 de Mayo\",\"a\":\"Avenida San Martín 487\"}": {
+  "lat": -37.7828674,
+  "lon": -67.7112975,
+  "tipo": "residential",
+  "nombre": "Avenida San Martin, 25 de Mayo, Municipio de 25 de Mayo, Departamento Puelén, La Pampa, L8201, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"25 de Mayo\",\"x\":[\"Martinengo\",\"Norberto Herrera\"]}": {
+  "lat": -37.7587923,
+  "lon": -67.7223355,
+  "tipo": "esquina",
+  "nombre": "Martinengo y Norberto Herrera",
+  "precision": "esquina"
+ },
+ "{\"l\":\"25 de Mayo\",\"a\":\"Padre Martinengo\"}": {
+  "lat": -37.7590399,
+  "lon": -67.7239937,
+  "tipo": "residential",
+  "nombre": "Padre Martinengo, 25 de Mayo, Municipio de 25 de Mayo, Departamento Puelén, La Pampa, L8201, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"25 de Mayo\",\"x\":[\"General Pico\",\"Eduardo Castex\"]}": {
+  "lat": -37.7689045,
+  "lon": -67.7173583,
+  "tipo": "esquina",
+  "nombre": "General Pico y Eduardo Castex",
+  "precision": "esquina"
+ },
+ "{\"l\":\"Eduardo Castex\",\"x\":[\"Domingo Savio\",\"Marín\"]}": null,
+ "{\"l\":\"Eduardo Castex\",\"x\":[\"Belgrano\",\"España\",\"San Martín\"]}": {
+  "lat": -35.9139941,
+  "lon": -64.29518325000001,
+  "tipo": "cuadra",
+  "nombre": "Belgrano entre España y San Martín",
+  "precision": "calle"
+ },
+ "{\"l\":\"Eduardo Castex\",\"a\":\"Estrada 1600\"}": {
+  "lat": -35.9150992,
+  "lon": -64.2930965,
+  "tipo": "residential",
+  "nombre": "Manuel Estrada, Eduardo Castex, Municipio de Eduardo Castex, Departamento Conhelo, La Pampa, 6380, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"Eduardo Castex\",\"a\":\"San Juan 2100\"}": {
+  "lat": -35.908606,
+  "lon": -64.2806358,
+  "tipo": "residential",
+  "nombre": "San Juan, Eduardo Castex, Municipio de Eduardo Castex, Departamento Conhelo, La Pampa, L6380, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"Eduardo Castex\",\"a\":\"Alberdi 842\"}": {
+  "lat": -35.9211654,
+  "lon": -64.2966215,
+  "tipo": "place",
+  "nombre": "842, Juan B. Alberdi, Eduardo Castex, Municipio de Eduardo Castex, Departamento Conhelo, La Pampa, 6380, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"General Acha\",\"a\":\"Pasaje Escuela 164\"}": {
+  "lat": -37.379616,
+  "lon": -64.5947767,
+  "tipo": "residential",
+  "nombre": "Pasaje Escuela 164, General Acha, Municipio de General Acha, Departamento Utracán, La Pampa, 8200, Argentina",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Acha\",\"a\":\"Larrea 745\"}": {
+  "lat": -37.3768994,
+  "lon": -64.5955891,
+  "tipo": "place",
+  "nombre": "745, Larrea, General Acha, Municipio de General Acha, Departamento Utracán, La Pampa, 8200, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Ingeniero Luiggi\",\"a\":\"Juan José Paso 900\"}": {
+  "lat": -35.3814514,
+  "lon": -64.4634655,
+  "tipo": "place",
+  "nombre": "900, Juan José Paso, Ingeniero Luiggi, Municipio de Ingeniero Luiggi, Departamento Realicó, La Pampa, 6205, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"General Pico\",\"a\":\"Calle 115 1008\"}": {
+  "lat": -35.647872,
+  "lon": -63.7671935,
+  "tipo": "place",
+  "nombre": "1008, Calle 115, Norte, General Pico, Municipio de General Pico, Departamento Maracó, La Pampa, 6360, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"122\",\"11 bis\"]}": {
+  "lat": -35.673681,
+  "lon": -63.7755214,
+  "tipo": "esquina",
+  "nombre": "122 y 11 bis",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"115\",\"20\"]}": {
+  "lat": -35.6480011,
+  "lon": -63.7673276,
+  "tipo": "esquina",
+  "nombre": "115 y 20",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"9\",\"104\"]}": {
+  "lat": -35.6664341,
+  "lon": -63.767534,
+  "tipo": "esquina",
+  "nombre": "9 y 104",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"3\",\"32\"]}": {
+  "lat": -35.6503502,
+  "lon": -63.7532673,
+  "tipo": "esquina",
+  "nombre": "3 y 32",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"10\",\"1\",\"3\"]}": {
+  "lat": -35.6591974,
+  "lon": -63.7651574,
+  "tipo": "cuadra",
+  "nombre": "10 entre 1 y 3",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"35\",\"8 bis\"]}": {
+  "lat": -35.6725321,
+  "lon": -63.7497089,
+  "tipo": "esquina",
+  "nombre": "35 y 8 bis",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"20\",\"15\",\"17\"]}": {
+  "lat": -35.6598381,
+  "lon": -63.752791099999996,
+  "tipo": "cuadra",
+  "nombre": "20 entre 15 y 17",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"9\",\"4\",\"6\"]}": {
+  "lat": -35.66381135,
+  "lon": -63.764287800000005,
+  "tipo": "cuadra",
+  "nombre": "9 entre 4 y 6",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"106\",\"1\",\"101\"]}": {
+  "lat": -35.663748350000006,
+  "lon": -63.77268005,
+  "tipo": "cuadra",
+  "nombre": "106 entre 1 y 101",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"4\",\"23\",\"25\"]}": {
+  "lat": -35.67033255,
+  "lon": -63.75727705,
+  "tipo": "cuadra",
+  "nombre": "4 entre 23 y 25",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"13\",\"20\"]}": {
+  "lat": -35.6586743,
+  "lon": -63.7542195,
+  "tipo": "esquina",
+  "nombre": "13 y 20",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"116\",\"11\",\"13 bis\"]}": {
+  "lat": -35.6719699,
+  "lon": -63.77201,
+  "tipo": "cuadra",
+  "nombre": "116 entre 11 y 13 bis",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"303\",\"300\",\"302\"]}": {
+  "lat": -35.6728222,
+  "lon": -63.77907875,
+  "tipo": "cuadra",
+  "nombre": "303 entre 300 y 302",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"1\",\"2\",\"4\"]}": {
+  "lat": -35.661478,
+  "lon": -63.7689272,
+  "tipo": "cuadra",
+  "nombre": "1 entre 2 y 4",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"11\",\"32\"]}": {
+  "lat": -35.6534124,
+  "lon": -63.7495662,
+  "tipo": "esquina",
+  "nombre": "11 y 32",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"16\",\"1\",\"3\"]}": {
+  "lat": -35.656925349999995,
+  "lon": -63.76233555,
+  "tipo": "cuadra",
+  "nombre": "16 entre 1 y 3",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"101\",\"4\",\"6\"]}": {
+  "lat": -35.659982049999996,
+  "lon": -63.768918549999995,
+  "tipo": "cuadra",
+  "nombre": "101 entre 4 y 6",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"a\":\"Calle 11 bis Oeste 426\"}": {
+  "lat": -35.6685806,
+  "lon": -63.7693343,
+  "tipo": "place",
+  "nombre": "426, Calle 11 bis Oeste, San Etelvino, General Pico, Municipio de General Pico, Departamento Maracó, La Pampa, 6360, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"General Pico\",\"a\":\"Calle 17 861\"}": {
+  "lat": -35.6614148,
+  "lon": -63.7534815,
+  "tipo": "building",
+  "nombre": "861, Calle 17, Centro, General Pico, Municipio de General Pico, Departamento Maracó, La Pampa, 6360, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"San Martín\",\"5\",\"7\"]}": {
+  "lat": -35.65767435,
+  "lon": -63.7595181,
+  "tipo": "cuadra",
+  "nombre": "San Martín entre 5 y 7",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"22\",\"15\",\"17\"]}": {
+  "lat": -35.65907885,
+  "lon": -63.75185905,
+  "tipo": "cuadra",
+  "nombre": "22 entre 15 y 17",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"16\",\"35\",\"37\"]}": {
+  "lat": -35.670385350000004,
+  "lon": -63.74602865,
+  "tipo": "cuadra",
+  "nombre": "16 entre 35 y 37",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"300\",\"115\",\"117\"]}": {
+  "lat": -35.6560269,
+  "lon": -63.7783366,
+  "tipo": "cuadra",
+  "nombre": "300 entre 115 y 117",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"33\",\"26\",\"28\"]}": {
+  "lat": -35.66416945,
+  "lon": -63.74114325,
+  "tipo": "cuadra",
+  "nombre": "33 entre 26 y 28",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"102\",\"25\",\"27\"]}": {
+  "lat": -35.672618650000004,
+  "lon": -63.75820525,
+  "tipo": "cuadra",
+  "nombre": "102 entre 25 y 27",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"29\",\"26\",\"28\"]}": {
+  "lat": -35.66261355,
+  "lon": -63.74302345,
+  "tipo": "cuadra",
+  "nombre": "29 entre 26 y 28",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"28\",\"11\",\"13\"]}": {
+  "lat": -35.6553296,
+  "lon": -63.750986600000005,
+  "tipo": "cuadra",
+  "nombre": "28 entre 11 y 13",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"112\",\"1\",\"3\"]}": null,
+ "{\"l\":\"General Pico\",\"x\":[\"13 bis\",\"120\"]}": {
+  "lat": -35.6736868,
+  "lon": -63.773653,
+  "tipo": "esquina",
+  "nombre": "13 bis y 120",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"a\":\"Calle 20 628\"}": {
+  "lat": -35.6588839,
+  "lon": -63.7538446,
+  "tipo": "place",
+  "nombre": "628, Calle 20, Centro, General Pico, Municipio de General Pico, Departamento Maracó, La Pampa, 6360, Argentina",
+  "precision": "exacta"
+ }
+}

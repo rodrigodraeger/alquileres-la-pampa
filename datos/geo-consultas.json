@@ -1,0 +1,965 @@
+{
+ "unlpam-2": {
+  "l": "Santa Rosa",
+  "a": "Avenida San Martín Oeste 854"
+ },
+ "unlpam-3": {
+  "l": "Santa Rosa",
+  "a": "Bonnet 524"
+ },
+ "unlpam-5": {
+  "l": "Santa Rosa",
+  "a": "Soza 311"
+ },
+ "unlpam-6": {
+  "l": "Santa Rosa",
+  "a": "Mansilla"
+ },
+ "unlpam-7": {
+  "l": "Santa Rosa",
+  "a": "Pestalozzi 1555"
+ },
+ "unlpam-8": {
+  "l": "Santa Rosa",
+  "a": "Juan XXIII 966"
+ },
+ "unlpam-9": {
+  "l": "Santa Rosa",
+  "x": [
+   "Neuquén",
+   "La Rioja"
+  ]
+ },
+ "unlpam-10": {
+  "l": "Santa Rosa",
+  "a": "Catamarca 330"
+ },
+ "unlpam-11": {
+  "l": "Santa Rosa",
+  "x": [
+   "Raúl B. Díaz",
+   "Paraná"
+  ]
+ },
+ "unlpam-12": {
+  "l": "Santa Rosa",
+  "a": "Urquiza"
+ },
+ "unlpam-15": {
+  "l": "General Pico",
+  "a": "Calle 2 Norte 246"
+ },
+ "unlpam-16": {
+  "l": "Santa Rosa",
+  "a": "Lagos 356"
+ },
+ "unlpam-17": {
+  "l": "Santa Rosa",
+  "a": "Florencio Pérez 1576"
+ },
+ "unlpam-18": {
+  "l": "Santa Rosa",
+  "a": "Neuquén 476"
+ },
+ "unlpam-19": {
+  "l": "Santa Rosa",
+  "a": "Colombia 1093"
+ },
+ "unlpam-20": {
+  "l": "General Pico",
+  "x": [
+   "7",
+   "104",
+   "106"
+  ]
+ },
+ "unlpam-22": {
+  "l": "Santa Rosa",
+  "a": "Avenida San Martín Oeste 854"
+ },
+ "unlpam-23": {
+  "l": "Santa Rosa",
+  "a": "Lagos 353"
+ },
+ "unlpam-24": {
+  "l": "Santa Rosa",
+  "a": "Viniegra 532"
+ },
+ "unlpam-25": {
+  "l": "General Pico",
+  "x": [
+   "5",
+   "118",
+   "120"
+  ]
+ },
+ "unlpam-26": {
+  "l": "General Pico",
+  "x": [
+   "1",
+   "114",
+   "116"
+  ]
+ },
+ "unlpam-27": {
+  "l": "General Pico",
+  "x": [
+   "7",
+   "118",
+   "120"
+  ]
+ },
+ "unlpam-28": {
+  "l": "General Pico",
+  "x": [
+   "11",
+   "32",
+   "34"
+  ]
+ },
+ "unlpam-29": {
+  "l": "General Pico",
+  "x": [
+   "11",
+   "32",
+   "34"
+  ]
+ },
+ "unlpam-30": {
+  "l": "Santa Rosa",
+  "a": "Coronel Gil 700"
+ },
+ "unlpam-32": {
+  "l": "Santa Rosa",
+  "a": "Colombia 1093"
+ },
+ "unlpam-34": {
+  "l": "Santa Rosa",
+  "p": "Plan Vial"
+ },
+ "unlpam-33": {
+  "l": "Santa Rosa",
+  "p": "Plan Vial"
+ },
+ "unlpam-35": {
+  "l": "Santa Rosa",
+  "a": "La Rioja 200"
+ },
+ "unlpam-36": {
+  "l": "Santa Rosa",
+  "x": [
+   "Constituyentes",
+   "Congreso",
+   "Medici"
+  ]
+ },
+ "unlpam-37": {
+  "l": "Santa Rosa",
+  "a": "Don Bosco 55"
+ },
+ "unlpam-38": {
+  "l": "General Pico",
+  "a": "Calle 13 Oeste 1131"
+ },
+ "unlpam-39": {
+  "l": "General Pico",
+  "x": [
+   "15",
+   "108",
+   "110"
+  ]
+ },
+ "unlpam-41": {
+  "l": "Santa Rosa",
+  "a": "Juan XXIII 966"
+ },
+ "unlpam-42": {
+  "l": "Santa Rosa",
+  "a": "Rivadavia 266"
+ },
+ "unlpam-43": {
+  "l": "Santa Rosa",
+  "x": [
+   "Cervantes",
+   "San Martín Oeste"
+  ]
+ },
+ "unlpam-44": {
+  "l": "General Pico",
+  "p": "Barrio Talleres"
+ },
+ "unlpam-45": {
+  "l": "General Pico",
+  "p": "Barrio Universitario"
+ },
+ "unlpam-46": {
+  "l": "General Pico",
+  "a": "Calle 104 Norte 386"
+ },
+ "unlpam-48": {
+  "l": "Santa Rosa",
+  "x": [
+   "Uruguay",
+   "Autonomista"
+  ]
+ },
+ "unlpam-49": {
+  "l": "Santa Rosa",
+  "a": "Juan XXIII 554"
+ },
+ "unlpam-50": {
+  "l": "Santa Rosa",
+  "a": "Juan XXIII 966"
+ },
+ "unlpam-51": {
+  "l": "Santa Rosa",
+  "a": "Coronel Gil 520"
+ },
+ "unlpam-52": {
+  "l": "Santa Rosa",
+  "a": "Plumerillo 156"
+ },
+ "unlpam-53": {
+  "l": "Santa Rosa",
+  "a": "José Ingenieros 1043"
+ },
+ "unlpam-54": {
+  "l": "Santa Rosa",
+  "p": "Villa Santillán"
+ },
+ "unlpam-55": {
+  "l": "General Pico",
+  "a": "Calle 9 116"
+ },
+ "unlpam-56": {
+  "l": "General Pico",
+  "a": "Calle 103 Oeste 613"
+ },
+ "unlpam-57": {
+  "l": "Santa Rosa",
+  "a": "Hipólito Yrigoyen 636"
+ },
+ "unlpam-58": {
+  "l": "Santa Rosa",
+  "x": [
+   "Yrigoyen",
+   "Oliver"
+  ]
+ },
+ "unlpam-59": {
+  "l": "Santa Rosa",
+  "a": "Moreno 300"
+ },
+ "unlpam-60": {
+  "l": "Santa Rosa",
+  "a": "Carlos Gardel 619"
+ },
+ "unlpam-61": {
+  "l": "Santa Rosa",
+  "x": [
+   "Alberdi",
+   "San Luis",
+   "Ferrando"
+  ]
+ },
+ "unlpam-62": {
+  "l": "Santa Rosa",
+  "a": "Alberdi 715"
+ },
+ "unlpam-63": {
+  "l": "Santa Rosa",
+  "a": "Avenida España 137"
+ },
+ "unlpam-64": {
+  "l": "Santa Rosa",
+  "a": "Santiago del Estero 675"
+ },
+ "unlpam-65": {
+  "l": "Santa Rosa",
+  "a": "Juan Facundo Quiroga 922"
+ },
+ "unlpam-66": {
+  "l": "General Pico",
+  "a": "Calle 2 765"
+ },
+ "unlpam-67": {
+  "l": "Santa Rosa",
+  "a": "Avenida Spinetto 920"
+ },
+ "unlpam-68": {
+  "l": "Santa Rosa",
+  "a": "Mendoza 109"
+ },
+ "unlpam-69": {
+  "l": "Santa Rosa",
+  "x": [
+   "Urquiza",
+   "Alem",
+   "Lisandro de la Torre"
+  ]
+ },
+ "unlpam-70": {
+  "l": "Santa Rosa",
+  "a": "Avenida San Martín Oeste 478"
+ },
+ "unlpam-71": {
+  "l": "Santa Rosa",
+  "a": "Perú 666"
+ },
+ "unlpam-72": {
+  "l": "Santa Rosa",
+  "a": "Venezuela 1053"
+ },
+ "unlpam-73": {
+  "l": "Santa Rosa",
+  "a": "Asunción del Paraguay 476"
+ },
+ "unlpam-74": {
+  "l": "Santa Rosa",
+  "p": "Plan Vial"
+ },
+ "unlpam-75": {
+  "l": "Santa Rosa",
+  "a": "Don Bosco 223"
+ },
+ "unlpam-77": {
+  "l": "Santa Rosa",
+  "a": "Allan Kardec 1036"
+ },
+ "unlpam-78": {
+  "l": "Santa Rosa",
+  "a": "Laferrere 650"
+ },
+ "unlpam-79": {
+  "l": "Santa Rosa",
+  "x": [
+   "Florencio Pérez",
+   "Colombato"
+  ]
+ },
+ "unlpam-80": {
+  "l": "Santa Rosa",
+  "a": "Lisandro de la Torre 434"
+ },
+ "unlpam-81": {
+  "l": "Santa Rosa",
+  "a": "Perú 721"
+ },
+ "unlpam-82": {
+  "l": "Santa Rosa",
+  "a": "Jujuy 1717"
+ },
+ "unlpam-83": {
+  "l": "Santa Rosa",
+  "a": "Avenida Spinetto 206"
+ },
+ "audisioinmobiliaria-5035170": {
+  "l": "General Pico",
+  "x": [
+   "8",
+   "121"
+  ]
+ },
+ "audisioinmobiliaria-14548825": {
+  "l": "General Pico",
+  "x": [
+   "San Martín",
+   "5"
+  ]
+ },
+ "audisioinmobiliaria-12043243": {
+  "l": "Speluzzi",
+  "p": "Speluzzi"
+ },
+ "audisioinmobiliaria-6262352": {
+  "l": "General Pico",
+  "x": [
+   "20",
+   "15"
+  ]
+ },
+ "audisioinmobiliaria-6294939": {
+  "l": "General Pico",
+  "x": [
+   "15",
+   "20"
+  ]
+ },
+ "audisioinmobiliaria-7308921": {
+  "l": "General Pico",
+  "x": [
+   "15",
+   "20"
+  ]
+ },
+ "audisioinmobiliaria-8684552": {
+  "l": "General Pico",
+  "x": [
+   "1",
+   "18",
+   "San Martín"
+  ]
+ },
+ "audisioinmobiliaria-9570108": {
+  "l": "General Pico",
+  "x": [
+   "116 bis",
+   "5",
+   "7"
+  ]
+ },
+ "audisioinmobiliaria-9829513": {
+  "l": "General Pico",
+  "x": [
+   "10",
+   "119",
+   "121"
+  ]
+ },
+ "audisioinmobiliaria-450446": {
+  "l": "General Pico",
+  "x": [
+   "San Martín",
+   "101",
+   "103"
+  ]
+ },
+ "audisioinmobiliaria-11175104": {
+  "l": "General Pico",
+  "x": [
+   "4",
+   "5",
+   "3"
+  ]
+ },
+ "audisioinmobiliaria-12366537": {
+  "l": "General Pico",
+  "x": [
+   "18",
+   "11",
+   "13"
+  ]
+ },
+ "audisioinmobiliaria-7512235": {
+  "l": "General Pico",
+  "x": [
+   "107",
+   "34",
+   "32"
+  ]
+ },
+ "audisioinmobiliaria-8062884": {
+  "l": "General Pico",
+  "x": [
+   "13",
+   "San Martín",
+   "16"
+  ]
+ },
+ "audisioinmobiliaria-7926333": {
+  "l": "General Pico",
+  "x": [
+   "22",
+   "19"
+  ]
+ },
+ "vision-13740289": {
+  "l": "General Pico",
+  "x": [
+   "San Martín",
+   "5"
+  ]
+ },
+ "vision-14315952": {
+  "l": "General Pico",
+  "x": [
+   "7",
+   "102"
+  ]
+ },
+ "vision-14318659": {
+  "l": "General Pico",
+  "x": [
+   "22",
+   "7"
+  ]
+ },
+ "vision-13349719": {
+  "l": "General Pico",
+  "x": [
+   "17",
+   "12",
+   "10"
+  ]
+ },
+ "vision-12438548": {
+  "l": "General Pico",
+  "x": [
+   "30",
+   "3",
+   "5"
+  ]
+ },
+ "vision-7871502": {
+  "l": "General Pico",
+  "x": [
+   "115",
+   "16"
+  ]
+ },
+ "vision-7671028": {
+  "l": "General Pico",
+  "x": [
+   "3",
+   "104",
+   "106"
+  ]
+ },
+ "vision-8426718": {
+  "l": "General Pico",
+  "x": [
+   "7",
+   "102"
+  ]
+ },
+ "vision-7967321": {
+  "l": "General Pico",
+  "x": [
+   "30",
+   "3",
+   "5"
+  ]
+ },
+ "vision-7935438": {
+  "l": "General Pico",
+  "x": [
+   "19",
+   "22"
+  ]
+ },
+ "Dft9ICcpSG1": {
+  "l": "General Pico",
+  "x": [
+   "300",
+   "305",
+   "307"
+  ]
+ },
+ "Dfo9T3zkRXN": {
+  "l": "General Pico",
+  "x": [
+   "11",
+   "110"
+  ]
+ },
+ "DfdJVsBoDlu": {
+  "l": "General Pico",
+  "x": [
+   "8",
+   "1",
+   "3"
+  ]
+ },
+ "DfPHEnJEaA6": {
+  "l": "General Pico",
+  "x": [
+   "101",
+   "20",
+   "22"
+  ]
+ },
+ "DfKs65qAGLU": {
+  "l": "General Pico",
+  "x": [
+   "304",
+   "327",
+   "327 bis"
+  ]
+ },
+ "DfDomScEWvq": {
+  "l": "General Pico",
+  "x": [
+   "24",
+   "25",
+   "27"
+  ]
+ },
+ "viaraserviciosinmobiliarios-departamento-en-alquiler-5-entre-4-y-6-1": {
+  "l": "General Pico",
+  "x": [
+   "5",
+   "4",
+   "6"
+  ]
+ },
+ "viaraserviciosinmobiliarios-casa-en-alquiler-9-esquina-110": {
+  "l": "General Pico",
+  "x": [
+   "9",
+   "110"
+  ]
+ },
+ "viaraserviciosinmobiliarios-departamento-en-alquiler-centrico-18-entre-15-y-17-piso-1": {
+  "l": "General Pico",
+  "x": [
+   "18",
+   "15",
+   "17"
+  ]
+ },
+ "viaraserviciosinmobiliarios-departamento-en-alquiler-106-entre-5-y-7-departamento-1": {
+  "l": "General Pico",
+  "x": [
+   "106",
+   "5",
+   "7"
+  ]
+ },
+ "tradens-alquila-vivienda": {
+  "l": "General Pico",
+  "a": "Calle 38 Norte 295"
+ },
+ "ip-alquilo-casa-calle-23-entre-12-y-14": {
+  "l": "General Pico",
+  "x": [
+   "23",
+   "12",
+   "14"
+  ]
+ },
+ "ip-dptos-frente-a-veterinaria": {
+  "l": "General Pico",
+  "p": "Facultad de Ciencias Veterinarias"
+ },
+ "DgfasnzowSQ": {
+  "l": "25 de Mayo",
+  "a": "Baldovino Ríos"
+ },
+ "DgYUyNWI5Et": {
+  "l": "25 de Mayo",
+  "a": "Avenida San Martín 487"
+ },
+ "DgAgJdujx3E": {
+  "l": "25 de Mayo",
+  "x": [
+   "Martinengo",
+   "Norberto Herrera"
+  ]
+ },
+ "DfXapuIFqBM": {
+  "l": "25 de Mayo",
+  "a": "Padre Martinengo"
+ },
+ "inmobiliariagabriel-237805": {
+  "l": "25 de Mayo",
+  "x": [
+   "General Pico",
+   "Eduardo Castex"
+  ]
+ },
+ "inmobiliariagabriel-232746": {
+  "l": "25 de Mayo",
+  "a": "Avenida San Martín 487"
+ },
+ "DgavE2UhC_f": {
+  "l": "Eduardo Castex",
+  "x": [
+   "Domingo Savio",
+   "Marín"
+  ]
+ },
+ "DgaaLCMh0xC": {
+  "l": "Eduardo Castex",
+  "x": [
+   "Belgrano",
+   "España",
+   "San Martín"
+  ]
+ },
+ "DgKwoT8Bq49": {
+  "l": "Eduardo Castex",
+  "a": "Estrada 1600"
+ },
+ "De5X-bsO3Rr": {
+  "l": "Eduardo Castex",
+  "a": "San Juan 2100"
+ },
+ "De5XEVIpGpq": {
+  "l": "Eduardo Castex",
+  "a": "Alberdi 842"
+ },
+ "fb-prieto-pasaje-escuela-164": {
+  "l": "General Acha",
+  "a": "Pasaje Escuela 164"
+ },
+ "fb-colombier-larrea-745": {
+  "l": "General Acha",
+  "a": "Larrea 745"
+ },
+ "fb-lapampachica-jose-paso-900": {
+  "l": "Ingeniero Luiggi",
+  "a": "Juan José Paso 900"
+ },
+ "barbeito-2802212": {
+  "l": "General Pico",
+  "a": "Calle 115 1008"
+ },
+ "barbeito-5784195": {
+  "l": "General Pico",
+  "x": [
+   "122",
+   "11 bis"
+  ]
+ },
+ "barbeito-7925808": {
+  "l": "General Pico",
+  "x": [
+   "22",
+   "19"
+  ]
+ },
+ "barbeito-7693600": {
+  "l": "General Pico",
+  "x": [
+   "115",
+   "20"
+  ]
+ },
+ "barbeito-4710839": {
+  "l": "General Pico",
+  "x": [
+   "15",
+   "20"
+  ]
+ },
+ "bellezze-125": {
+  "l": "General Pico",
+  "x": [
+   "9",
+   "104"
+  ]
+ },
+ "bellezze-387": {
+  "l": "General Pico",
+  "x": [
+   "3",
+   "32"
+  ]
+ },
+ "bellezze-572": {
+  "l": "General Pico",
+  "x": [
+   "10",
+   "1",
+   "3"
+  ]
+ },
+ "bellezze-1160": {
+  "l": "General Pico",
+  "x": [
+   "35",
+   "8 bis"
+  ]
+ },
+ "bellezze-262": {
+  "l": "General Pico",
+  "x": [
+   "20",
+   "15",
+   "17"
+  ]
+ },
+ "bellezze-1270": {
+  "l": "General Pico",
+  "x": [
+   "9",
+   "4",
+   "6"
+  ]
+ },
+ "bellezze-1128": {
+  "l": "General Pico",
+  "x": [
+   "106",
+   "1",
+   "101"
+  ]
+ },
+ "bellezze-1117": {
+  "l": "General Pico",
+  "x": [
+   "106",
+   "5",
+   "7"
+  ]
+ },
+ "bellezze-1055": {
+  "l": "General Pico",
+  "x": [
+   "4",
+   "23",
+   "25"
+  ]
+ },
+ "bellezze-1442": {
+  "l": "General Pico",
+  "x": [
+   "13",
+   "20"
+  ]
+ },
+ "bellezze-137": {
+  "l": "General Pico",
+  "x": [
+   "1",
+   "114",
+   "116"
+  ]
+ },
+ "bellezze-1468": {
+  "l": "General Pico",
+  "x": [
+   "7",
+   "104",
+   "106"
+  ]
+ },
+ "bellezze-605": {
+  "l": "General Pico",
+  "x": [
+   "116",
+   "11",
+   "13 bis"
+  ]
+ },
+ "bellezze-265": {
+  "l": "General Pico",
+  "x": [
+   "303",
+   "300",
+   "302"
+  ]
+ },
+ "bellezze-1211": {
+  "l": "General Pico",
+  "x": [
+   "1",
+   "2",
+   "4"
+  ]
+ },
+ "bellezze-528": {
+  "l": "General Pico",
+  "x": [
+   "11",
+   "32"
+  ]
+ },
+ "bellezze-193": {
+  "l": "General Pico",
+  "x": [
+   "16",
+   "1",
+   "3"
+  ]
+ },
+ "DfnSWGEjzvP": {
+  "l": "General Pico",
+  "x": [
+   "101",
+   "4",
+   "6"
+  ]
+ },
+ "DfafkiCGRv0": {
+  "l": "General Pico",
+  "a": "Calle 11 bis Oeste 426"
+ },
+ "DfaVbZXmo_l": {
+  "l": "General Pico",
+  "a": "Calle 17 861"
+ },
+ "DfW-qpWkQaG": {
+  "l": "General Pico",
+  "x": [
+   "San Martín",
+   "5",
+   "7"
+  ]
+ },
+ "Dd4nzDtCa6N": {
+  "l": "General Pico",
+  "x": [
+   "22",
+   "15",
+   "17"
+  ]
+ },
+ "DgAT7Eox-KX": {
+  "l": "General Pico",
+  "x": [
+   "16",
+   "35",
+   "37"
+  ]
+ },
+ "DfFOduQxatJ": {
+  "l": "General Pico",
+  "x": [
+   "300",
+   "115",
+   "117"
+  ]
+ },
+ "DfAnw8BKmRY": {
+  "l": "General Pico",
+  "x": [
+   "33",
+   "26",
+   "28"
+  ]
+ },
+ "Det_em5R8Pu": {
+  "l": "General Pico",
+  "x": [
+   "102",
+   "25",
+   "27"
+  ]
+ },
+ "DesbPY3Rm5R": {
+  "l": "General Pico",
+  "x": [
+   "29",
+   "26",
+   "28"
+  ]
+ },
+ "ginestet-11929624": {
+  "l": "General Pico",
+  "x": [
+   "28",
+   "11",
+   "13"
+  ]
+ },
+ "DgftHllmCVz": {
+  "l": "General Pico",
+  "x": [
+   "112",
+   "1",
+   "3"
+  ]
+ },
+ "Df65AMFFgAS": {
+  "l": "General Pico",
+  "x": [
+   "13 bis",
+   "120"
+  ]
+ },
+ "baldone-187995": {
+  "l": "General Pico",
+  "a": "Calle 20 628"
+ }
+}

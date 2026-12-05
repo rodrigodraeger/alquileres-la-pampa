@@ -1,0 +1,56 @@
+{
+ "ip-dptos-frente-a-veterinaria": {
+  "lat": -35.66989,
+  "lon": -63.77687,
+  "precision": "barrio",
+  "nota": "Frente a la Facultad de Ciencias Veterinarias (punto de OSM de la facultad)"
+ },
+ "angelucci-73": {
+  "lat": -35.6701338,
+  "lon": -63.7798381,
+  "precision": "exacta",
+  "nota": "Coordenadas que publica la web de Angelucci"
+ },
+ "angelucci-71": {
+  "lat": -35.666672,
+  "lon": -63.760408,
+  "precision": "exacta",
+  "nota": "Coordenadas que publica la web de Angelucci"
+ },
+ "angelucci-70": {
+  "lat": -35.6663331,
+  "lon": -63.7576976,
+  "precision": "exacta",
+  "nota": "Coordenadas que publica la web de Angelucci"
+ },
+ "angelucci-68": {
+  "lat": -35.662782,
+  "lon": -63.7487661,
+  "precision": "exacta",
+  "nota": "Coordenadas que publica la web de Angelucci"
+ },
+ "angelucci-60": {
+  "lat": -35.6632387,
+  "lon": -63.749616,
+  "precision": "exacta",
+  "nota": "Coordenadas que publica la web de Angelucci"
+ },
+ "angelucci-57": {
+  "lat": -35.6620967,
+  "lon": -63.7597552,
+  "precision": "exacta",
+  "nota": "Coordenadas que publica la web de Angelucci"
+ },
+ "angelucci-14": {
+  "lat": -35.6531216,
+  "lon": -63.7530745,
+  "precision": "exacta",
+  "nota": "Coordenadas que publica la web de Angelucci"
+ },
+ "angelucci-12": {
+  "lat": -35.670214,
+  "lon": -63.780012,
+  "precision": "exacta",
+  "nota": "Coordenadas que publica la web de Angelucci"
+ }
+}
