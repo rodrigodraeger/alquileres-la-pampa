@@ -960,5 +960,83 @@
   "tipo": "place",
   "nombre": "628, Calle 20, Centro, General Pico, Municipio de General Pico, Departamento Maracó, La Pampa, 6360, Argentina",
   "precision": "exacta"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"26\",\"21\",\"23\"]}": {
+  "lat": -35.660292600000005,
+  "lon": -63.7467743,
+  "tipo": "cuadra",
+  "nombre": "26 entre 21 y 23",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"21\",\"4\",\"6\"]}": {
+  "lat": -35.6687982,
+  "lon": -63.758183599999995,
+  "tipo": "cuadra",
+  "nombre": "21 entre 4 y 6",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"29\",\"12\"]}": {
+  "lat": -35.6692119,
+  "lon": -63.7511664,
+  "tipo": "esquina",
+  "nombre": "29 y 12",
+  "precision": "esquina"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"44\",\"25\",\"27\"]}": {
+  "lat": -35.6550252,
+  "lon": -63.736285699999996,
+  "tipo": "cuadra",
+  "nombre": "44 entre 25 y 27",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"103\",\"102\",\"104\"]}": {
+  "lat": -35.66144065,
+  "lon": -63.772640949999996,
+  "tipo": "cuadra",
+  "nombre": "103 entre 102 y 104",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"34\",\"13\",\"15\"]}": {
+  "lat": -35.65377215,
+  "lon": -63.74721295,
+  "tipo": "cuadra",
+  "nombre": "34 entre 13 y 15",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"x\":[\"20\",\"17\",\"19\"]}": {
+  "lat": -35.66061185,
+  "lon": -63.75184145,
+  "tipo": "cuadra",
+  "nombre": "20 entre 17 y 19",
+  "precision": "calle"
+ },
+ "{\"l\":\"General Pico\",\"a\":\"Fraternidad 73\"}": {
+  "lat": -35.6694499,
+  "lon": -63.761657,
+  "tipo": "place",
+  "nombre": "73, Calle La Fraternidad, Talleres, General Pico, Municipio de General Pico, Departamento Maracó, La Pampa, 6360, Argentina",
+  "precision": "exacta"
+ },
+ "{\"l\":\"Santa Rosa\",\"x\":[\"Bonet\",\"Donati\"]}": null,
+ "{\"l\":\"Santa Rosa\",\"x\":[\"Ameghino\",\"Juan XXIII\"]}": {
+  "lat": -36.629922,
+  "lon": -64.2933706,
+  "tipo": "esquina",
+  "nombre": "Ameghino y Juan XXIII",
+  "precision": "esquina"
+ },
+ "{\"l\":\"Santa Rosa\",\"x\":[\"Medici\",\"Luther King\"]}": {
+  "lat": -36.6302775,
+  "lon": -64.2744393,
+  "tipo": "esquina",
+  "nombre": "Medici y Luther King",
+  "precision": "esquina"
+ },
+ "{\"l\":\"Santa Rosa\",\"a\":\"Allan Kardec 2570\"}": {
+  "lat": -36.6428771,
+  "lon": -64.2793655,
+  "tipo": "place",
+  "nombre": "2570, Allan Kardec, Colonia Escalante, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
  }
 }

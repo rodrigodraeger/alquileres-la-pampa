@@ -258,5 +258,44 @@
   "cruce": "parcial",
   "prueba": "https://baldoneinmobiliaria.com.ar/ad/alquiler-localdepartamento-centrico-150-mts-gral-pico",
   "nota": "En la web también tiene una casa de 3 dormitorios para estudiantes (Pje. Vernet 1080), fuera del recorte."
+ },
+ "irinalabarereinmobiliaria": {
+  "nombre": "Irina Labarere Servicios Inmobiliarios",
+  "localidad": "General Pico",
+  "instagram": "irinalabarereinmobiliaria",
+  "web": null,
+  "listado_alquiler": null,
+  "facebook": null,
+  "telefono": "2302 690818",
+  "direccion_local": "Calle 9 esquina 24, General Pico",
+  "cruce": "no",
+  "prueba": "https://www.instagram.com/p/Dgh0S8_ETCc/",
+  "nota": "Apareció por Marketplace el 5/12/2026. Publica los mismos avisos en Instagram, con dirección y precio."
+ },
+ "legado_propiedades": {
+  "nombre": "Legado Propiedades",
+  "localidad": "General Pico",
+  "instagram": "legado_propiedades",
+  "web": null,
+  "listado_alquiler": null,
+  "facebook": null,
+  "telefono": "02302 327514",
+  "direccion_local": "Calle 6 Norte N° 95, esquina 101, General Pico",
+  "cruce": "no",
+  "prueba": "https://www.instagram.com/p/Df4wjwSkZUL/",
+  "nota": "Apareció por Marketplace el 5/12/2026. En Instagram no siempre pone el precio; a veces figura en la publicación de Marketplace."
+ },
+ "inmobiliariagrupo.ghione": {
+  "nombre": "Inmobiliaria Grupo Ghione",
+  "localidad": "General Pico",
+  "instagram": "inmobiliariagrupo.ghione",
+  "web": null,
+  "listado_alquiler": null,
+  "facebook": null,
+  "telefono": "2302 556431",
+  "direccion_local": null,
+  "cruce": "no",
+  "prueba": "https://www.instagram.com/p/Dd95vL-Nc6E/",
+  "nota": "Apareció por Marketplace el 5/12/2026. Publica sin dirección ni precio."
  }
 }

@@ -961,5 +961,100 @@
  "baldone-187995": {
   "l": "General Pico",
   "a": "Calle 20 628"
+ },
+ "Dgh0S8_ETCc": {
+  "l": "General Pico",
+  "x": [
+   "26",
+   "21",
+   "23"
+  ]
+ },
+ "DggQJjcAM9m": {
+  "l": "General Pico",
+  "x": [
+   "21",
+   "4",
+   "6"
+  ]
+ },
+ "DgQLCPMoLv9": {
+  "l": "General Pico",
+  "x": [
+   "29",
+   "12"
+  ]
+ },
+ "DgPlmUEEQJS": {
+  "l": "General Pico",
+  "x": [
+   "44",
+   "25",
+   "27"
+  ]
+ },
+ "DgNrt1loG1k": {
+  "l": "General Pico",
+  "x": [
+   "103",
+   "102",
+   "104"
+  ]
+ },
+ "Df5C7V-EQ-_": {
+  "l": "General Pico",
+  "x": [
+   "34",
+   "13",
+   "15"
+  ]
+ },
+ "Df0c4EEmHiW": {
+  "l": "General Pico",
+  "x": [
+   "20",
+   "17",
+   "19"
+  ]
+ },
+ "mp-2063241967507931": {
+  "l": "General Pico",
+  "a": "Fraternidad 73"
+ },
+ "mp-1162314410101892": {
+  "l": "General Pico",
+  "a": "Fraternidad 73"
+ },
+ "mp-1483796657024196": {
+  "l": "Santa Rosa",
+  "x": [
+   "Bonet",
+   "Donati"
+  ]
+ },
+ "mp-1130820623072708": {
+  "l": "Santa Rosa",
+  "x": [
+   "Bonet",
+   "Donati"
+  ]
+ },
+ "mp-2301252244069661": {
+  "l": "Santa Rosa",
+  "x": [
+   "Ameghino",
+   "Juan XXIII"
+  ]
+ },
+ "mp-1858996308580136": {
+  "l": "Santa Rosa",
+  "x": [
+   "Medici",
+   "Luther King"
+  ]
+ },
+ "mp-1798031574820167": {
+  "l": "Santa Rosa",
+  "a": "Allan Kardec 2570"
  }
 }

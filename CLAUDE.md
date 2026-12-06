@@ -6,7 +6,9 @@ El mapa solo difunde lo que ya está publicado y enlaza a la fuente: no alquila,
 
 ## Fuentes
 
-Solo fuentes públicas: inmobiliarias y corredores, sus webs y redes abiertas, portales, clasificados de diarios digitales y de papel. Nada de grupos de Facebook ni Marketplace.
+Solo fuentes públicas: inmobiliarias y corredores, sus webs y redes abiertas, portales, clasificados de diarios digitales y de papel, y Facebook Marketplace (desde el 5/12/2026). Nada de grupos de Facebook.
+
+Se relevan las localidades de unos 5.000 habitantes o más: Santa Rosa, General Pico, Toay, General Acha, Eduardo Castex, 25 de Mayo, Intendente Alvear, Realicó, Victorica, Guatraché, Macachín, Ingeniero Luiggi, Catriló y Quemú Quemú. Lo que aparezca de otras localidades también entra.
 
 - **Santa Rosa y Toay** no se relevan acá: armar.js lee los avisos disponibles y el registro de bajas de `../alquileres-santa-rosa/alquileres.html` (constantes `DATOS` y `ALQUILADOS`), deja afuera los de 3 dormitorios o más (los que no dicen cuántos tienen entran como "sin dato", igual que los propios) y copia las fotos a `fotos/`. Para actualizarlos, primero se actualiza y se arma ese repo.
 - **Resto de la provincia**: cada vez se revisan todas las fuentes de cada inmobiliaria de `datos/inmobiliarias.json`, con las mismas reglas de Viedma:
@@ -15,6 +17,7 @@ Solo fuentes públicas: inmobiliarias y corredores, sus webs y redes abiertas, p
   3. Página de Facebook de la inmobiliaria (no grupos ni Marketplace): `fuente` `Facebook`, `id` con prefijo `fb-`, `url` al posteo y `fecha` del posteo. Muchas inmobiliarias de localidades chicas publican solo ahí, a veces en placas sin dirección. Facebook solo se lee con sesión iniciada: usar el Chrome de Rodri.
   4. Portales: `fuente` con el nombre del portal, `id` con prefijo (`zp-`, `ml-`, `ap-`) y `url` al aviso.
   5. Clasificados de diarios: entran si se publicaron hasta 10 días antes del relevamiento y quedan 10 días más desde `ultima_vez`. Llevan `"clasificado":true`, `anunciante`, `fecha` y `ultima_vez`.
+  6. Facebook Marketplace, con el Chrome de Rodri. Se abre `facebook.com/marketplace/category/propertyrentals?sortBy=creation_time_descend&latitude=<lat>&longitude=<lon>&radius=10&exact=false` con las coordenadas de `localidades.json` (no cambia la ubicación guardada de la cuenta). Entra como clasificado: `fuente` `Marketplace`, `id` `mp-<número>`, `anunciante` `Particular` (nunca el nombre de quien publica) y `contacto` `Mensaje por Marketplace`. Las publicaciones de alquiler no muestran la fecha; el HTML de `/marketplace/item/<id>/` trae `publish_time` solo en una de cada cuatro. Como la lista viene ordenada por fecha, las que tienen `publish_time` sirven de referencia: una publicación entra si está por encima de una referencia de los últimos 10 días, y lleva como `fecha` la de la referencia que le sigue, con el rango aclarado en `detalle`. Las que quedan entre una referencia nueva y una vieja no entran. Si la publicación es de una inmobiliaria, se busca su cuenta y el aviso se carga desde ahí; Marketplace muestra precios de relleno ("$450", "$1.111"), que no se copian. Los clasificados de Marketplace de Santa Rosa y Toay se cargan en este repo, no en el de Santa Rosa. Sin fotos: las URL de las imágenes no se pueden sacar del navegador.
 - **Registro habitacional UNLPam**: planilla pública enlazada desde https://www.unlpam.edu.ar/beneficios-estudiantes/registro-habitacional. Se baja como CSV, se guarda en `datos/unlpam-AAAA-MM-DD.json` **sin teléfonos ni contactos** y se muestra como capa aparte (sin corte de fecha, porque la planilla no tiene fechas). `dorm` es 0 solo cuando el tipo dice monoambiente; el resto queda `null`. El id `unlpam-N` es el número de fila de la planilla: en cada descarga nueva hay que revisar las consultas `unlpam-*` de `geo-consultas.json` contra las filas nuevas, porque si la UNLPam agrega o borra filas, la ubicación queda pegada a otra propiedad.
 
 En el mapa entran avisos publicados desde el 1 de septiembre de 2026 (constante `CORTE` de armar.js, que corta el armado si encuentra uno anterior sin `"excluir":true`). Solo entra una inmobiliaria a `inmobiliarias.json` si tiene al menos un alquiler de vivienda probado con una URL (`prueba`). Si un aviso aparece en varias fuentes, va una sola fila; si dos inmobiliarias publican la misma unidad, la segunda va en `DUPLICADOS` de armar.js. Sin web propia, un aviso con más de dos meses desde la publicación o desde `visto` lleva la etiqueta "Sospecha de alquilado".
@@ -29,7 +32,11 @@ Revisadas el 5/12/2026 sin alquileres de vivienda publicados (volver a mirarlas 
 - Intendente Alvear: Chapaleufú (Instagram, solo ventas y locales), Inmocentro (Facebook sin actividad desde 2024), Dominici (Facebook activo, sin alquileres), Gina Pepa, Alvora.
 - Macachín: Pedro Huerta (Facebook, último posteo de agosto), Servicios Profesionales (sin actividad desde 2025), Duilio Strauss.
 - Realicó: Joaquín Fortuna (Facebook, campos y ventas; también tiene oficina en Castex y Macachín). El resto del padrón no tiene web ni redes.
-- Victorica, Guatraché y Quemú Quemú: los matriculados del padrón no tienen web ni redes encontradas.
+- Victorica y Quemú Quemú: los matriculados del padrón no tienen web ni redes encontradas.
+- Guatraché: SGA Estudio Inmobiliario (Instagram, ventas y remates). Stork, Kette y Botta, sin web ni redes.
+- Catriló: Segura Rodríguez Inversiones (web, ventas y loteos), Rodrigo García (Instagram sin actividad desde enero de 2026).
+
+Marketplace, el 5/12/2026: sin alquileres de vivienda de los últimos 10 días en Realicó, Intendente Alvear, Victorica, Macachín, Guatraché, Ingeniero Luiggi, Catriló, Quemú Quemú, Eduardo Castex y General Acha (lo que hay es alquiler por día, locales y pedidos de gente que busca).
 
 ## Datos
 
